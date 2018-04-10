@@ -207,6 +207,7 @@ A summary of each key, its value, its optionality, and its type for `resources` 
 |url| string | yes | The resource's website. *NOTE: Ensure this is correctly formatted with https://, www., etc. as some phones will not correct your errors.*”
 |address | string | yes | The address to provide to the native mapping application.”
 |description | string | no | A short, informative description of what the resource is an how it can help the user.
+|email | string | no | The email address of resource, if applicable.
 |phones | collection | yes | A collection of phone numbers for this resource.”
 
 ... and the `phones` format...
